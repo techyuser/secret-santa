@@ -698,7 +698,7 @@ export function GiftBox3D({ isOpening, onClick, className = '' }: GiftBox3DProps
   if (fallback) {
     return (
       <img
-        src="/images/reveal-emerald-box.jpg"
+        src={`${import.meta.env.BASE_URL}images/reveal-emerald-box.jpg`}
         alt="An emerald-green matte linen Christmas gift box tied with a champagne-gold satin ribbon."
         className={`w-full h-full object-cover transition-all duration-1000 ${
           isOpening ? 'scale-105 opacity-35 blur-[2px]' : 'scale-100 opacity-95'

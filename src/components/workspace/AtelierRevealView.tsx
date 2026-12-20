@@ -182,7 +182,7 @@ export function AtelierRevealView({
             <Suspense
               fallback={
                 <img
-                  src="/images/reveal-emerald-box.jpg"
+                  src={`${import.meta.env.BASE_URL}images/reveal-emerald-box.jpg`}
                   alt="An emerald-green matte linen Christmas gift box tied with a champagne-gold satin ribbon."
                   className="w-full h-full object-cover opacity-90"
                 />

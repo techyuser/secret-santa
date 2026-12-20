@@ -12,7 +12,7 @@ export function SecretSection() {
       {/* Dramatic Wax-Sealed Envelope Photography */}
       <div className="absolute inset-0 z-0">
         <img
-          src="/images/secret-envelope.jpg"
+          src={`${import.meta.env.BASE_URL}images/secret-envelope.jpg`}
           alt="A deckle-edged charcoal and ivory cotton envelope sealed with a glossy deep crimson wax seal embossed with a star on midnight silk velvet."
           className="w-full h-full object-cover object-[72%_center] opacity-85"
           loading="lazy"

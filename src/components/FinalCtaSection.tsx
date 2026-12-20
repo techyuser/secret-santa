@@ -13,7 +13,7 @@ export function FinalCtaSection({ onStartExchange }: FinalCtaSectionProps) {
       {/* Festive atmospheric background */}
       <div className="absolute inset-0 z-0">
         <img
-          src="/images/cta-finale.jpg"
+          src={`${import.meta.env.BASE_URL}images/cta-finale.jpg`}
           alt="Snow-dusted evergreen pine branches illuminated by warm golden fairy lights against a serene midnight-blue winter sky."
           className="w-full h-full object-cover object-center opacity-90"
           loading="lazy"

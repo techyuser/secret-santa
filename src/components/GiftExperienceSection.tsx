@@ -144,7 +144,7 @@ export function GiftExperienceSection() {
 
             <div className="relative overflow-hidden rounded-[4px] aspect-[3/4] max-w-[440px] bg-[#070A0F] border border-[#F5F0E6]/[0.07] group">
               <img
-                src="/images/gift-experience.jpg"
+                src={`${import.meta.env.BASE_URL}images/gift-experience.jpg`}
                 alt="Curated Christmas gifts arranged on dark wood: forest-green cashmere scarf, charcoal ceramic carafe, ivory linen book, glowing amber candle, and wax-sealed parcel."
                 className="w-full h-full object-cover transition-transform duration-1000 ease-out group-hover:scale-[1.03]"
                 loading="lazy"

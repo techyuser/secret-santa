@@ -48,7 +48,7 @@ export function Hero({ onCreateExchange, onJoinExchange }: HeroProps) {
         style={{ transform: `translate3d(0, ${bgOffset}px, 0)` }}
       >
         <img
-          src="/images/hero-interior.jpg"
+          src={`${import.meta.env.BASE_URL}images/hero-interior.jpg`}
           alt="A grand Christmas living room at night featuring a glowing evergreen tree, glass ornaments, wrapped gifts, and gentle snowfall outside an arched window."
           className="w-full h-full object-cover object-[70%_center] hero-ken-burns select-none"
           fetchPriority="high"

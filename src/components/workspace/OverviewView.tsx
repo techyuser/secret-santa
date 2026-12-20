@@ -74,7 +74,7 @@ export function OverviewView({ gameState, onNavigate }: OverviewViewProps) {
       <section className="relative overflow-hidden rounded-[8px] gilded-frame bg-[#0B0F17]">
         <div className="absolute inset-0 z-0">
           <img
-            src="/images/atelier-overview.jpg"
+            src={`${import.meta.env.BASE_URL}images/atelier-overview.jpg`}
             alt=""
             aria-hidden="true"
             className="w-full h-full object-cover object-right opacity-75"

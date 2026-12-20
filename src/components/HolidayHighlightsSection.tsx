@@ -245,7 +245,7 @@ export function HolidayHighlightsSection({ onStartExchange }: HolidayHighlightsS
             </div>
             <div className="lg:col-span-5 relative h-[220px] lg:h-full min-h-[220px]">
               <img
-                src="/images/reveal-emerald-box.jpg"
+                src={`${import.meta.env.BASE_URL}images/reveal-emerald-box.jpg`}
                 alt="Emerald-green linen Christmas gift box tied with champagne satin ribbon."
                 className="w-full h-full object-cover"
                 loading="lazy"

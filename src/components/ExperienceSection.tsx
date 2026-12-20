@@ -17,7 +17,7 @@ const steps: StepItem[] = [
     description:
       'Add everyone you want around the table — close friends, distant cousins, or your favourite colleagues. No accounts, no endless group-chat threads, no chasing email confirmations.',
     detail: 'Invite links ready in seconds',
-    image: '/images/step-gather.jpg',
+    image: `${import.meta.env.BASE_URL}images/step-gather.jpg`,
     alt: 'Friends gathered around a candlelit walnut dining table with linen napkins, pine sprigs, and warm golden bokeh.',
     layout: 'left-wide',
   },
@@ -28,7 +28,7 @@ const steps: StepItem[] = [
     description:
       'Define your gift budget, choose your exchange date, and quietly set pairing exclusions so partners, siblings, or last year’s match never draw each other again.',
     detail: 'Smart exclusions & custom budgets',
-    image: '/images/step-rules.jpg',
+    image: `${import.meta.env.BASE_URL}images/step-rules.jpg`,
     alt: 'Deckle-edged cotton stationery cards, antique brass fountain pen, champagne silk ribbon, and pine sprig on dark slate.',
     layout: 'right-framed',
   },
@@ -39,7 +39,7 @@ const steps: StepItem[] = [
     description:
       'With one quiet click, every participant is matched into a seamless, conflict-free circle. Sealed private links are generated immediately — so even the host stays surprised.',
     detail: 'Private host-blind matching',
-    image: '/images/step-magic.jpg',
+    image: `${import.meta.env.BASE_URL}images/step-magic.jpg`,
     alt: 'Hands tying a champagne-gold silk ribbon bow around a matte obsidian-black wrapped gift box with warm bokeh behind.',
     layout: 'left-overlap',
   },
@@ -50,7 +50,7 @@ const steps: StepItem[] = [
     description:
       'Share each personal link directly. When opened, your recipient discovers who they are gifting for, alongside their curated wishes, favourite colours, and thoughtful hints.',
     detail: 'One private link per person',
-    image: '/images/step-reveal.jpg',
+    image: `${import.meta.env.BASE_URL}images/step-reveal.jpg`,
     alt: 'A person in a dark knit sweater smiling warmly by firelight while opening a textured cream cotton envelope.',
     layout: 'right-intimate',
   },
